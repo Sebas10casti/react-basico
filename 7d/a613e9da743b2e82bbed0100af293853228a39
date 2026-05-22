@@ -1,0 +1,14 @@
+src/App.css
+  h_cf606958793484 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.0",
+  "base_commit_sha": "7da613e9da743b2e82bbed0100af293853228a39",
+  "prompts": {},
+  "humans": {
+    "h_cf606958793484": {
+      "author": "scastiblanco_meli <sebastian.castiblanco@mercadolibre.com.co>"
+    }
+  }
+}
