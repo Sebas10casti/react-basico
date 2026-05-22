@@ -1,0 +1,12 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.0",
+  "base_commit_sha": "0300333cb2df17b07e08cac11d18b8489e74eab7",
+  "prompts": {},
+  "humans": {
+    "h_f088d556414bd8": {
+      "author": "Sebas10casti <sebas07casti@gmail.com>"
+    }
+  }
+}
